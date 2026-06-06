@@ -1,5 +1,5 @@
 id: fabapp-hello-world
-name: fabapp-hello-world
+name: Hola Mundo
 version: 1.0.0
 services:
   auth:
@@ -10,11 +10,16 @@ services:
       enabled: true
     allowedRedirectUris:
       - http://localhost:5173
+      - https://stout-basin-a7ead11d48-westeurope.webapp.fabricapps.net
   data:
-    enabled: true
+    enabled: false
     dialect: mssql
   staticHosting:
     enabled: true
     folder: dist
     buildCommand: npm run build:fabric
     indexDocument: index.html
+  storage:
+    enabled: false
+  functions:
+    enabled: false
